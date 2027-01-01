@@ -1,0 +1,269 @@
+[
+  {
+    "id": "ing-001",
+    "_id": "ing-001",
+    "name": "Shredded Mozzarella Cheese",
+    "unitType": "kg",
+    "categoryId": "cat-ing-001",
+    "category": {
+      "_id": "cat-ing-001",
+      "id": "cat-ing-001",
+      "name": "Dairy & Cheese",
+      "type": "ingredient"
+    },
+    "costPrice": 1200,
+    "isActive": false,
+    "createdAt": "2026-10-26T14:39:29.836Z",
+    "updatedAt": "2026-11-17T08:57:18.620Z"
+  },
+  {
+    "id": "ing-002",
+    "_id": "ing-002",
+    "name": "Boneless Chicken Breast",
+    "unitType": "kg",
+    "categoryId": "cat-ing-002",
+    "category": {
+      "_id": "cat-ing-002",
+      "id": "cat-ing-002",
+      "name": "Meat & Poultry",
+      "type": "ingredient"
+    },
+    "costPrice": 850,
+    "isActive": false,
+    "createdAt": "2026-10-26T16:39:29.836Z",
+    "updatedAt": "2026-11-17T08:56:46.001Z"
+  },
+  {
+    "id": "ing-003",
+    "_id": "ing-003",
+    "name": "Extra Virgin Olive Oil",
+    "unitType": "ltr",
+    "categoryId": "cat-ing-001",
+    "category": {
+      "_id": "cat-ing-001",
+      "id": "cat-ing-001",
+      "name": "Dairy & Cheese",
+      "type": "ingredient"
+    },
+    "costPrice": 2400,
+    "isActive": false,
+    "createdAt": "2026-10-26T22:39:29.836Z",
+    "updatedAt": "2026-11-17T08:56:47.642Z"
+  },
+  {
+    "id": "ac06696c-564e-4829-8cd5-2e8a1252145f",
+    "_id": "ac06696c-564e-4829-8cd5-2e8a1252145f",
+    "restaurantId": "rest-001",
+    "name": "Almond Flour 1793097570251",
+    "unitType": "kg",
+    "category": {
+      "id": "bc5b326d-81d1-446a-9af7-61c654dee120",
+      "_id": "bc5b326d-81d1-446a-9af7-61c654dee120",
+      "name": "Bakery & Pastries 1793097570205",
+      "type": "product"
+    },
+    "categoryId": "bc5b326d-81d1-446a-9af7-61c654dee120",
+    "costPrice": 1650,
+    "isActive": false,
+    "createdAt": "2026-10-27T10:39:30.256Z",
+    "updatedAt": "2026-10-27T10:39:30.296Z"
+  },
+  {
+    "id": "f109c1e0-be66-4bbc-a7ca-b66ba1ac8b71",
+    "_id": "f109c1e0-be66-4bbc-a7ca-b66ba1ac8b71",
+    "restaurantId": "rest-001",
+    "name": "Almond Flour 1793097666111",
+    "unitType": "kg",
+    "category": {
+      "id": "c7a2d5b2-de4d-4f8b-9ac6-63734a93bdfc",
+      "_id": "c7a2d5b2-de4d-4f8b-9ac6-63734a93bdfc",
+      "name": "Bakery & Pastries 1793097666083",
+      "type": "product"
+    },
+    "categoryId": "c7a2d5b2-de4d-4f8b-9ac6-63734a93bdfc",
+    "costPrice": 1650,
+    "isActive": false,
+    "createdAt": "2026-10-27T10:41:06.116Z",
+    "updatedAt": "2026-10-27T10:41:06.189Z"
+  },
+  {
+    "id": "44472ddf-e880-4a90-bc70-a13c429e231a",
+    "_id": "44472ddf-e880-4a90-bc70-a13c429e231a",
+    "restaurantId": "rest-001",
+    "name": "Almond Flour 1793099435745",
+    "unitType": "kg",
+    "category": {
+      "id": "8b7978b7-5870-4261-9e75-c39cb6968167",
+      "_id": "8b7978b7-5870-4261-9e75-c39cb6968167",
+      "name": "Bakery & Pastries 1793099435731",
+      "type": "product"
+    },
+    "categoryId": "8b7978b7-5870-4261-9e75-c39cb6968167",
+    "costPrice": 1650,
+    "isActive": false,
+    "createdAt": "2026-10-27T11:10:35.756Z",
+    "updatedAt": "2026-10-27T11:10:35.822Z"
+  },
+  {
+    "id": "cb3ad5f7-53db-4463-829c-9ecf4fe5b710",
+    "_id": "cb3ad5f7-53db-4463-829c-9ecf4fe5b710",
+    "restaurantId": "rest-001",
+    "name": "Almond Flour 1793100857837",
+    "unitType": "kg",
+    "category": {
+      "id": "026afb99-5d2e-4310-8a55-514424331011",
+      "_id": "026afb99-5d2e-4310-8a55-514424331011",
+      "name": "Bakery & Pastries 1793100857800",
+      "type": "product"
+    },
+    "categoryId": "026afb99-5d2e-4310-8a55-514424331011",
+    "costPrice": 1650,
+    "isActive": false,
+    "createdAt": "2026-10-27T11:34:17.846Z",
+    "updatedAt": "2026-10-27T11:34:17.946Z"
+  },
+  {
+    "id": "32f2fdce-514f-4064-ae0b-53f3912c839e",
+    "_id": "32f2fdce-514f-4064-ae0b-53f3912c839e",
+    "restaurantId": "rest-001",
+    "name": "Almond Flour 1793101148306",
+    "unitType": "kg",
+    "category": {
+      "id": "ea5bf424-909b-4e94-981f-d2f82a448f2d",
+      "_id": "ea5bf424-909b-4e94-981f-d2f82a448f2d",
+      "name": "Bakery & Pastries 1793101148276",
+      "type": "product"
+    },
+    "categoryId": "ea5bf424-909b-4e94-981f-d2f82a448f2d",
+    "costPrice": 1650,
+    "isActive": false,
+    "createdAt": "2026-10-27T11:39:08.318Z",
+    "updatedAt": "2026-10-27T11:39:08.383Z"
+  },
+  {
+    "id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+    "_id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+    "restaurantId": "rest-001",
+    "name": "chese",
+    "unitType": "kg",
+    "category": {
+      "id": "cat-ing-001",
+      "_id": "cat-ing-001",
+      "name": "Dairy & Cheese",
+      "type": "ingredient"
+    },
+    "categoryId": "cat-ing-001",
+    "costPrice": 5134,
+    "isActive": true,
+    "createdAt": "2026-11-17T08:57:35.945Z",
+    "updatedAt": "2026-11-17T08:57:35.945Z"
+  },
+  {
+    "id": "358d6803-379d-4acb-8fa7-bbdeb3c50e35",
+    "_id": "358d6803-379d-4acb-8fa7-bbdeb3c50e35",
+    "restaurantId": "rest-001",
+    "name": "meat ball",
+    "unitType": "kg",
+    "category": {
+      "id": "cat-ing-002",
+      "_id": "cat-ing-002",
+      "name": "Meat & Poultry",
+      "type": "ingredient"
+    },
+    "categoryId": "cat-ing-002",
+    "costPrice": 142,
+    "isActive": true,
+    "createdAt": "2026-11-17T08:57:55.801Z",
+    "updatedAt": "2026-11-17T08:57:55.801Z"
+  },
+  {
+    "id": "33975638-a90c-45a9-986d-f1882f32c836",
+    "_id": "33975638-a90c-45a9-986d-f1882f32c836",
+    "restaurantId": "rest-001",
+    "name": "giasdwq",
+    "unitType": "kg",
+    "category": {
+      "id": "cea9703d-e398-4caf-a8c6-54eb483abfab",
+      "_id": "cea9703d-e398-4caf-a8c6-54eb483abfab",
+      "name": "giga",
+      "type": "ingredient"
+    },
+    "categoryId": "cea9703d-e398-4caf-a8c6-54eb483abfab",
+    "costPrice": 1235,
+    "isActive": false,
+    "createdAt": "2026-12-07T16:16:58.709Z",
+    "updatedAt": "2026-12-07T16:17:17.340Z"
+  },
+  {
+    "id": "e06f2ed0-61a2-47a7-8bce-7546ecfbae98",
+    "_id": "e06f2ed0-61a2-47a7-8bce-7546ecfbae98",
+    "restaurantId": "rest-001",
+    "name": "Rice",
+    "unitType": "kg",
+    "category": {
+      "id": "cat-ing-001",
+      "_id": "cat-ing-001",
+      "name": "Dairy & Cheese",
+      "type": "ingredient"
+    },
+    "categoryId": "cat-ing-001",
+    "costPrice": 500,
+    "isActive": false,
+    "createdAt": "2026-12-07T16:18:39.284Z",
+    "updatedAt": "2026-12-07T16:19:56.259Z"
+  },
+  {
+    "id": "ee7f71fe-6437-4433-803e-44880fe4a0c2",
+    "_id": "ee7f71fe-6437-4433-803e-44880fe4a0c2",
+    "restaurantId": "rest-001",
+    "name": "White Rice",
+    "unitType": "kg",
+    "category": {
+      "id": "f9257503-1fcb-4021-b37d-75caf4a48f47",
+      "_id": "f9257503-1fcb-4021-b37d-75caf4a48f47",
+      "name": "Rice",
+      "type": "ingredient"
+    },
+    "categoryId": "f9257503-1fcb-4021-b37d-75caf4a48f47",
+    "costPrice": 500,
+    "isActive": false,
+    "createdAt": "2026-12-07T16:20:14.386Z",
+    "updatedAt": "2026-12-07T16:20:18.705Z"
+  },
+  {
+    "id": "5e5c781a-07ce-44d0-ad56-96da0e083806",
+    "_id": "5e5c781a-07ce-44d0-ad56-96da0e083806",
+    "restaurantId": "rest-001",
+    "name": "white rice",
+    "unitType": "kg",
+    "category": {
+      "id": "f9257503-1fcb-4021-b37d-75caf4a48f47",
+      "_id": "f9257503-1fcb-4021-b37d-75caf4a48f47",
+      "name": "Rice",
+      "type": "ingredient"
+    },
+    "categoryId": "f9257503-1fcb-4021-b37d-75caf4a48f47",
+    "costPrice": 1300,
+    "isActive": false,
+    "createdAt": "2026-12-07T16:20:46.605Z",
+    "updatedAt": "2026-12-07T16:20:55.620Z"
+  },
+  {
+    "id": "76769ba7-3dc3-4eed-afa2-60d251562bfa",
+    "_id": "76769ba7-3dc3-4eed-afa2-60d251562bfa",
+    "restaurantId": "rest-001",
+    "name": "White Rice",
+    "unitType": "kg",
+    "category": {
+      "id": "a1570191-5e38-480c-a79b-fd3bb123e1dd",
+      "_id": "a1570191-5e38-480c-a79b-fd3bb123e1dd",
+      "name": "Rice",
+      "type": "ingredient"
+    },
+    "categoryId": "a1570191-5e38-480c-a79b-fd3bb123e1dd",
+    "costPrice": 500,
+    "isActive": true,
+    "createdAt": "2026-12-07T16:22:14.361Z",
+    "updatedAt": "2026-12-07T16:22:14.361Z"
+  }
+]

@@ -1,0 +1,161 @@
+[
+  {
+    "id": "branch-001",
+    "_id": "branch-001",
+    "name": "Main Downtown Branch",
+    "branchCode": "MAIN-01",
+    "location": "Central Avenue, Downtown Plaza",
+    "contact": "+92 300 1234567",
+    "timing": {
+      "open": "10:00 AM",
+      "close": "11:30 PM"
+    },
+    "timezone": "Asia/Karachi",
+    "tax": {
+      "cash": 5,
+      "card": 5,
+      "bank": 5
+    },
+    "restaurantId": "rest-001",
+    "isActive": true,
+    "createdAt": "2026-10-20T10:39:29.835Z",
+    "updatedAt": "2026-10-27T10:39:29.836Z"
+  },
+  {
+    "id": "branch-002",
+    "_id": "branch-002",
+    "name": "DHA Express Branch",
+    "branchCode": "DHA-02",
+    "location": "Phase 5 Commercial, DHA",
+    "contact": "+92 321 7654321",
+    "timing": {
+      "open": "12:00 PM",
+      "close": "02:00 AM"
+    },
+    "timezone": "Asia/Karachi",
+    "tax": {
+      "cash": 5,
+      "card": 5,
+      "bank": 5
+    },
+    "restaurantId": "rest-001",
+    "isActive": true,
+    "createdAt": "2026-10-24T10:39:29.836Z",
+    "updatedAt": "2026-10-27T10:39:29.836Z"
+  },
+  {
+    "id": "29275a2a-dc73-4a1c-b460-7f2fdbcf8a2f",
+    "_id": "29275a2a-dc73-4a1c-b460-7f2fdbcf8a2f",
+    "restaurantId": "rest-001",
+    "branchCode": "BR-2939",
+    "name": "Blue Area Branch",
+    "contact": "+92 300 9988776",
+    "location": "Blue Area, Islamabad",
+    "timing": {
+      "open": "11:00 AM",
+      "close": "12:00 AM"
+    },
+    "timezone": "Asia/Karachi",
+    "tax": {
+      "cash": 5,
+      "card": 5,
+      "bank": 5
+    },
+    "shifts": [],
+    "isActive": false,
+    "createdAt": "2026-10-27T10:39:30.181Z",
+    "updatedAt": "2026-10-27T10:39:30.315Z"
+  },
+  {
+    "id": "ac26eb27-dc87-4d51-97eb-0077b85dabda",
+    "_id": "ac26eb27-dc87-4d51-97eb-0077b85dabda",
+    "restaurantId": "rest-001",
+    "branchCode": "BR-6365",
+    "name": "Blue Area Branch",
+    "contact": "+92 300 9988776",
+    "location": "Blue Area, Islamabad",
+    "timing": {
+      "open": "11:00 AM",
+      "close": "12:00 AM"
+    },
+    "timezone": "Asia/Karachi",
+    "tax": {
+      "cash": 5,
+      "card": 5,
+      "bank": 5
+    },
+    "shifts": [],
+    "isActive": false,
+    "createdAt": "2026-10-27T10:41:06.045Z",
+    "updatedAt": "2026-10-27T10:41:06.210Z"
+  },
+  {
+    "id": "91c1544a-9073-45c5-8a17-8f2e2b2d4c02",
+    "_id": "91c1544a-9073-45c5-8a17-8f2e2b2d4c02",
+    "restaurantId": "rest-001",
+    "branchCode": "BR-7474",
+    "name": "Blue Area Branch",
+    "contact": "+92 300 9988776",
+    "location": "Blue Area, Islamabad",
+    "timing": {
+      "open": "11:00 AM",
+      "close": "12:00 AM"
+    },
+    "timezone": "Asia/Karachi",
+    "tax": {
+      "cash": 5,
+      "card": 5,
+      "bank": 5
+    },
+    "shifts": [],
+    "isActive": false,
+    "createdAt": "2026-10-27T11:10:35.698Z",
+    "updatedAt": "2026-10-27T11:10:35.853Z"
+  },
+  {
+    "id": "0e9b1a56-d5ad-4f73-8754-fabf99ea83d8",
+    "_id": "0e9b1a56-d5ad-4f73-8754-fabf99ea83d8",
+    "restaurantId": "rest-001",
+    "branchCode": "BR-7492",
+    "name": "Blue Area Branch",
+    "contact": "+92 300 9988776",
+    "location": "Blue Area, Islamabad",
+    "timing": {
+      "open": "11:00 AM",
+      "close": "12:00 AM"
+    },
+    "timezone": "Asia/Karachi",
+    "tax": {
+      "cash": 5,
+      "card": 5,
+      "bank": 5
+    },
+    "shifts": [],
+    "isActive": false,
+    "createdAt": "2026-10-27T11:34:17.732Z",
+    "updatedAt": "2026-10-27T11:34:17.977Z"
+  },
+  {
+    "id": "5decc7d9-b428-46bd-b50c-2ae9ff3b6738",
+    "_id": "5decc7d9-b428-46bd-b50c-2ae9ff3b6738",
+    "restaurantId": "rest-001",
+    "branchCode": "BR-1253",
+    "name": "Blue Area Branch",
+    "contact": "+92 300 9988776",
+    "location": "Blue Area, Islamabad",
+    "timing": {
+      "open": "11:00 AM",
+      "close": "12:00 AM"
+    },
+    "timezone": "Asia/Karachi",
+    "tax": {
+      "cash": 5,
+      "card": 5,
+      "bank": 5
+    },
+    "shifts": [],
+    "isActive": false,
+    "createdAt": "2026-10-27T11:39:08.245Z",
+    "updatedAt": "2026-10-27T11:39:08.405Z"
+  }
+]

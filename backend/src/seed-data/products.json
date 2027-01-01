@@ -1,0 +1,641 @@
+[
+  {
+    "id": "prod-001",
+    "_id": "prod-001",
+    "restaurantId": "rest-001",
+    "name": "Grilled Chicken Alfredo Pasta",
+    "description": "Creamy parmesan and mozzarella alfredo sauce with grilled chicken breast over fettuccine",
+    "categoryId": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+    "category": {
+      "id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "_id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "name": "zinaf",
+      "type": "product"
+    },
+    "variations": [
+      {
+        "size": "small",
+        "price": 1233,
+        "ingredients": [
+          {
+            "ingredientId": {
+              "_id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+              "id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+              "name": "chese",
+              "unitType": "kg"
+            },
+            "refType": "Ingredient",
+            "quantity": 123,
+            "size": null
+          }
+        ]
+      }
+    ],
+    "addOn": [
+      {
+        "itemId": {
+          "_id": "4d57addc-6189-4057-a016-49cc8eccf617",
+          "id": "4d57addc-6189-4057-a016-49cc8eccf617",
+          "name": "Crispy Mozzarella Stick"
+        },
+        "refType": "Product",
+        "price": 1235,
+        "quantity": 3,
+        "size": "small"
+      },
+      {
+        "itemId": {
+          "_id": "358d6803-379d-4acb-8fa7-bbdeb3c50e35",
+          "id": "358d6803-379d-4acb-8fa7-bbdeb3c50e35",
+          "name": "meat ball",
+          "unitType": "kg"
+        },
+        "refType": "Ingredient",
+        "price": 2155,
+        "quantity": 2,
+        "size": null
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=500&auto=format&fit=crop&q=60",
+    "hasDeal": false,
+    "isActive": false,
+    "createdAt": "2026-11-12T14:17:59.518Z",
+    "updatedAt": "2026-12-01T11:29:46.402Z"
+  },
+  {
+    "id": "prod-002",
+    "_id": "prod-002",
+    "restaurantId": "rest-001",
+    "name": "Smoky BBQ Ribeye Steak",
+    "description": "Char-grilled prime ribeye steak served with herb butter, mashed potatoes and sautéed vegetables",
+    "categoryId": "cat-prod-001",
+    "category": {
+      "id": "cat-prod-001",
+      "_id": "cat-prod-001",
+      "name": "Main Course",
+      "type": "product"
+    },
+    "variations": [
+      {
+        "size": "250g",
+        "price": 2650,
+        "ingredients": [
+          {
+            "ingredientId": {
+              "_id": "ing-003",
+              "id": "ing-003",
+              "name": "Extra Virgin Olive Oil",
+              "unitType": "ltr"
+            },
+            "refType": "Ingredient",
+            "quantity": 0.05,
+            "size": null
+          }
+        ]
+      },
+      {
+        "size": "350g",
+        "price": 3450,
+        "ingredients": [
+          {
+            "ingredientId": {
+              "_id": "ing-003",
+              "id": "ing-003",
+              "name": "Extra Virgin Olive Oil",
+              "unitType": "ltr"
+            },
+            "refType": "Ingredient",
+            "quantity": 0.08,
+            "size": null
+          }
+        ]
+      }
+    ],
+    "addOn": [],
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=500&auto=format&fit=crop&q=60",
+    "hasDeal": false,
+    "isActive": false,
+    "createdAt": "2026-11-12T16:17:59.518Z",
+    "updatedAt": "2026-11-18T16:20:06.060Z"
+  },
+  {
+    "id": "prod-003",
+    "_id": "prod-003",
+    "restaurantId": "rest-001",
+    "name": "Crispy Mozzarella Sticks",
+    "description": "Golden breaded mozzarella cheese sticks served with house marinara dip",
+    "categoryId": "cat-prod-002",
+    "category": {
+      "id": "cat-prod-002",
+      "_id": "cat-prod-002",
+      "name": "Appetizers & Starters",
+      "type": "product"
+    },
+    "variations": [
+      {
+        "size": "6 pcs",
+        "price": 750,
+        "ingredients": [
+          {
+            "ingredientId": {
+              "_id": "ing-001",
+              "id": "ing-001",
+              "name": "Shredded Mozzarella Cheese",
+              "unitType": "kg"
+            },
+            "refType": "Ingredient",
+            "quantity": 0.15,
+            "size": null
+          }
+        ]
+      }
+    ],
+    "addOn": [],
+    "image": "https://images.unsplash.com/photo-1531749668029-2db88e4276c7?w=500&auto=format&fit=crop&q=60",
+    "hasDeal": false,
+    "isActive": false,
+    "createdAt": "2026-11-12T20:17:59.518Z",
+    "updatedAt": "2026-11-18T16:20:04.708Z"
+  },
+  {
+    "id": "65e8475c-85a2-492a-9dfa-e0bcd39e13f6",
+    "_id": "65e8475c-85a2-492a-9dfa-e0bcd39e13f6",
+    "restaurantId": "rest-001",
+    "name": "jigi",
+    "description": "jazz",
+    "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/88/9f/fd/caption.jpg?w=1100&h=1100&s=1",
+    "category": {
+      "id": "3a63a31a-3e79-439b-b8f1-ab6ab4d813ce",
+      "_id": "3a63a31a-3e79-439b-b8f1-ab6ab4d813ce",
+      "name": "Appetizers & Starters",
+      "type": "product"
+    },
+    "categoryId": "3a63a31a-3e79-439b-b8f1-ab6ab4d813ce",
+    "variations": [
+      {
+        "size": "small",
+        "price": 12300,
+        "ingredients": [
+          {
+            "ingredientId": {
+              "_id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+              "id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+              "name": "chese",
+              "unitType": "kg"
+            },
+            "refType": "Ingredient",
+            "quantity": 12,
+            "size": null
+          }
+        ]
+      }
+    ],
+    "addOn": [],
+    "hasDeal": false,
+    "isActive": false,
+    "createdAt": "2026-11-18T10:49:18.754Z",
+    "updatedAt": "2026-11-18T11:31:13.562Z"
+  },
+  {
+    "id": "9ff8c6f7-62cd-455a-a6d8-10ba55f05e8a",
+    "_id": "9ff8c6f7-62cd-455a-a6d8-10ba55f05e8a",
+    "restaurantId": "rest-001",
+    "name": "sad",
+    "description": "asd",
+    "image": "dasd",
+    "category": {
+      "id": "653a53e9-8fa0-4bfd-9f15-f08ae42fc960",
+      "_id": "653a53e9-8fa0-4bfd-9f15-f08ae42fc960",
+      "name": "fish",
+      "type": "product"
+    },
+    "categoryId": "653a53e9-8fa0-4bfd-9f15-f08ae42fc960",
+    "variations": [
+      {
+        "size": "sda",
+        "price": 123,
+        "ingredients": []
+      }
+    ],
+    "addOn": [],
+    "hasDeal": false,
+    "isActive": false,
+    "createdAt": "2026-11-18T16:17:17.241Z",
+    "updatedAt": "2026-11-18T16:17:30.880Z"
+  },
+  {
+    "id": "f2415002-7484-4235-8d6a-d2323fd3c5e3",
+    "_id": "f2415002-7484-4235-8d6a-d2323fd3c5e3",
+    "restaurantId": "rest-001",
+    "name": "sad",
+    "description": "sad",
+    "image": "asd",
+    "category": {
+      "id": "3a63a31a-3e79-439b-b8f1-ab6ab4d813ce",
+      "_id": "3a63a31a-3e79-439b-b8f1-ab6ab4d813ce",
+      "name": "Appetizers & Starters",
+      "type": "product"
+    },
+    "categoryId": "3a63a31a-3e79-439b-b8f1-ab6ab4d813ce",
+    "variations": [
+      {
+        "size": "asd",
+        "price": 123,
+        "ingredients": []
+      }
+    ],
+    "addOn": [],
+    "hasDeal": false,
+    "isActive": false,
+    "createdAt": "2026-11-18T16:18:06.392Z",
+    "updatedAt": "2026-11-18T16:18:16.583Z"
+  },
+  {
+    "id": "df427290-1fea-48d2-8cb6-3c8348242ec3",
+    "_id": "df427290-1fea-48d2-8cb6-3c8348242ec3",
+    "restaurantId": "rest-001",
+    "name": "dsa",
+    "description": "sad",
+    "image": "kjad",
+    "category": {
+      "id": "10dccb9e-03ad-428e-9045-f387500c1c24",
+      "_id": "10dccb9e-03ad-428e-9045-f387500c1c24",
+      "name": "Main Course",
+      "type": "product"
+    },
+    "categoryId": "10dccb9e-03ad-428e-9045-f387500c1c24",
+    "variations": [
+      {
+        "size": "sad",
+        "price": 113,
+        "ingredients": []
+      }
+    ],
+    "addOn": [],
+    "hasDeal": false,
+    "isActive": false,
+    "createdAt": "2026-11-18T16:18:48.235Z",
+    "updatedAt": "2026-11-18T16:18:52.069Z"
+  },
+  {
+    "id": "960dbd5a-d768-479e-a7f4-2f0a6ec9a985",
+    "_id": "960dbd5a-d768-479e-a7f4-2f0a6ec9a985",
+    "restaurantId": "rest-001",
+    "name": "Smokey BBQ Ribeye Steak",
+    "description": "a rich, heavily marbled cut of beef infused with wood-smoke aroma and a savory, caramelized barbecue crust",
+    "image": "https://www.vindulge.com/wp-content/uploads/2016/05/2-Grilled-Ribeye-Steaks.jpg",
+    "category": {
+      "id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "_id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "name": "zinaf",
+      "type": "product"
+    },
+    "categoryId": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+    "variations": [
+      {
+        "size": "small",
+        "price": 1500,
+        "ingredients": [
+          {
+            "ingredientId": {
+              "_id": "358d6803-379d-4acb-8fa7-bbdeb3c50e35",
+              "id": "358d6803-379d-4acb-8fa7-bbdeb3c50e35",
+              "name": "meat ball",
+              "unitType": "kg"
+            },
+            "refType": "Ingredient",
+            "quantity": 20,
+            "size": null
+          }
+        ]
+      }
+    ],
+    "addOn": [],
+    "hasDeal": false,
+    "isActive": false,
+    "createdAt": "2026-11-18T16:29:11.851Z",
+    "updatedAt": "2026-12-01T10:38:28.347Z"
+  },
+  {
+    "id": "4d57addc-6189-4057-a016-49cc8eccf617",
+    "_id": "4d57addc-6189-4057-a016-49cc8eccf617",
+    "restaurantId": "rest-001",
+    "name": "Crispy Mozzarella Stick",
+    "description": "elongated pieces of mozzarella cheese coated in seasoned batter or breadcrumbs and fried (or baked) until golden brown with a stretchy, melted center.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMNJVxr1X1BzHGI9mKJNxizdowghfU3n9hLfr8x5orHzjP8RpUfJ45weVn&s=10",
+    "category": {
+      "id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "_id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "name": "zinaf",
+      "type": "product"
+    },
+    "categoryId": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+    "variations": [
+      {
+        "size": "small",
+        "price": 123,
+        "ingredients": []
+      }
+    ],
+    "addOn": [
+      {
+        "itemId": {
+          "_id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+          "id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+          "name": "chese",
+          "unitType": "kg"
+        },
+        "refType": "Ingredient",
+        "price": 1492,
+        "quantity": 6,
+        "size": null
+      },
+      {
+        "itemId": {
+          "_id": "358d6803-379d-4acb-8fa7-bbdeb3c50e35",
+          "id": "358d6803-379d-4acb-8fa7-bbdeb3c50e35",
+          "name": "meat ball",
+          "unitType": "kg"
+        },
+        "refType": "Ingredient",
+        "price": 37,
+        "quantity": 25,
+        "size": null
+      }
+    ],
+    "hasDeal": false,
+    "isActive": false,
+    "createdAt": "2026-11-18T16:33:54.376Z",
+    "updatedAt": "2026-12-07T15:55:30.612Z"
+  },
+  {
+    "id": "67e8bcf8-d4c4-4277-9d6b-f44c22045dfd",
+    "_id": "67e8bcf8-d4c4-4277-9d6b-f44c22045dfd",
+    "restaurantId": "rest-001",
+    "name": "zinga",
+    "description": "zingaralla",
+    "image": "sf",
+    "category": {
+      "id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "_id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "name": "zinaf",
+      "type": "product"
+    },
+    "categoryId": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+    "variations": [
+      {
+        "size": "34567",
+        "price": 5678,
+        "ingredients": [
+          {
+            "ingredientId": {
+              "_id": "358d6803-379d-4acb-8fa7-bbdeb3c50e35",
+              "id": "358d6803-379d-4acb-8fa7-bbdeb3c50e35",
+              "name": "meat ball",
+              "unitType": "kg"
+            },
+            "refType": "Ingredient",
+            "quantity": 34567,
+            "size": null
+          },
+          {
+            "ingredientId": {
+              "_id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+              "id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+              "name": "chese",
+              "unitType": "kg"
+            },
+            "refType": "Ingredient",
+            "quantity": 9876,
+            "size": null
+          }
+        ]
+      }
+    ],
+    "addOn": [],
+    "hasDeal": false,
+    "isActive": false,
+    "createdAt": "2026-11-26T12:51:39.414Z",
+    "updatedAt": "2026-11-26T16:02:02.783Z"
+  },
+  {
+    "id": "12e810b6-d361-4fc1-b074-a3935e63c104",
+    "_id": "12e810b6-d361-4fc1-b074-a3935e63c104",
+    "restaurantId": "rest-001",
+    "name": "jigi",
+    "description": "you are jigi man",
+    "image": "123",
+    "category": {
+      "id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "_id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "name": "zinaf",
+      "type": "product"
+    },
+    "categoryId": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+    "variations": [
+      {
+        "size": "small",
+        "price": 5324,
+        "ingredients": [
+          {
+            "ingredientId": {
+              "_id": "4d57addc-6189-4057-a016-49cc8eccf617",
+              "id": "4d57addc-6189-4057-a016-49cc8eccf617",
+              "name": "Crispy Mozzarella Stick"
+            },
+            "refType": "Product",
+            "quantity": 5,
+            "size": "small"
+          }
+        ]
+      }
+    ],
+    "addOn": [],
+    "hasDeal": false,
+    "isActive": false,
+    "createdAt": "2026-12-01T15:26:59.358Z",
+    "updatedAt": "2026-12-01T15:27:08.920Z"
+  },
+  {
+    "id": "9ff99388-c826-4f10-b7bd-66855bc775d5",
+    "_id": "9ff99388-c826-4f10-b7bd-66855bc775d5",
+    "restaurantId": "rest-001",
+    "name": "diga",
+    "description": "gia is the best",
+    "image": "0323",
+    "category": {
+      "id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "_id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "name": "zinaf",
+      "type": "product"
+    },
+    "categoryId": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+    "variations": [
+      {
+        "size": "small",
+        "price": 1200,
+        "ingredients": [
+          {
+            "ingredientId": {
+              "_id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+              "id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+              "name": "chese",
+              "unitType": "kg"
+            },
+            "refType": "Ingredient",
+            "quantity": 12,
+            "size": null
+          }
+        ]
+      }
+    ],
+    "addOn": [],
+    "hasDeal": false,
+    "isActive": false,
+    "createdAt": "2026-12-01T15:49:02.910Z",
+    "updatedAt": "2026-12-01T16:44:04.340Z"
+  },
+  {
+    "id": "9d52cfbf-b9b2-4480-956f-88c944707ba3",
+    "_id": "9d52cfbf-b9b2-4480-956f-88c944707ba3",
+    "restaurantId": "rest-001",
+    "name": "zinga",
+    "description": "hehe",
+    "image": "4",
+    "category": {
+      "id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "_id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "name": "zinaf",
+      "type": "product"
+    },
+    "categoryId": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+    "variations": [
+      {
+        "size": "small",
+        "price": 2100,
+        "ingredients": [
+          {
+            "ingredientId": {
+              "_id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+              "id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+              "name": "chese",
+              "unitType": "kg"
+            },
+            "refType": "Ingredient",
+            "quantity": 5,
+            "size": null
+          }
+        ]
+      }
+    ],
+    "addOn": [],
+    "hasDeal": false,
+    "isActive": false,
+    "createdAt": "2026-12-01T16:19:24.077Z",
+    "updatedAt": "2026-12-01T16:44:03.653Z"
+  },
+  {
+    "id": "15744d60-3c8f-4943-a75e-249d68f17519",
+    "_id": "15744d60-3c8f-4943-a75e-249d68f17519",
+    "restaurantId": "rest-001",
+    "name": "giga",
+    "description": "giga burger123",
+    "image": "412",
+    "category": {
+      "id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "_id": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+      "name": "zinaf",
+      "type": "product"
+    },
+    "categoryId": "e956a0ff-0615-48b5-9686-4e6b1ee72218",
+    "variations": [
+      {
+        "size": "small",
+        "price": 1200,
+        "ingredients": [
+          {
+            "ingredientId": {
+              "_id": "358d6803-379d-4acb-8fa7-bbdeb3c50e35",
+              "id": "358d6803-379d-4acb-8fa7-bbdeb3c50e35",
+              "name": "meat ball",
+              "unitType": "kg"
+            },
+            "refType": "Ingredient",
+            "quantity": 12,
+            "size": null
+          }
+        ]
+      }
+    ],
+    "addOn": [
+      {
+        "itemId": {
+          "_id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+          "id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+          "name": "chese",
+          "unitType": "kg"
+        },
+        "refType": "Ingredient",
+        "price": 521,
+        "quantity": 2,
+        "size": null
+      }
+    ],
+    "hasDeal": false,
+    "isActive": false,
+    "createdAt": "2026-12-07T09:31:48.176Z",
+    "updatedAt": "2026-12-07T15:50:23.175Z"
+  },
+  {
+    "id": "4767db8f-30fc-497b-b1aa-357f3cbc87b8",
+    "_id": "4767db8f-30fc-497b-b1aa-357f3cbc87b8",
+    "restaurantId": "rest-001",
+    "name": "spaghetti and meat balls",
+    "description": "a classic Italian-American main dish made with long, thin spaghetti noodles, savory tomato sauce, and seasoned meatballs",
+    "image": "https://cdn.loveandlemons.com/wp-content/uploads/2020/02/spaghetti-and-meatballs.jpg",
+    "category": {
+      "id": "72e6fe53-f24b-46ab-9720-54367f12a0d9",
+      "_id": "72e6fe53-f24b-46ab-9720-54367f12a0d9",
+      "name": "Noodles",
+      "type": "product"
+    },
+    "categoryId": "72e6fe53-f24b-46ab-9720-54367f12a0d9",
+    "variations": [
+      {
+        "size": "small",
+        "price": 3000,
+        "ingredients": [
+          {
+            "ingredientId": {
+              "_id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+              "id": "5e5c1f4f-13d1-41f7-8416-5a40601f3b13",
+              "name": "chese",
+              "unitType": "kg"
+            },
+            "refType": "Ingredient",
+            "quantity": 15,
+            "size": null
+          }
+        ]
+      }
+    ],
+    "addOn": [
+      {
+        "itemId": {
+          "_id": "358d6803-379d-4acb-8fa7-bbdeb3c50e35",
+          "id": "358d6803-379d-4acb-8fa7-bbdeb3c50e35",
+          "name": "meat ball",
+          "unitType": "kg"
+        },
+        "refType": "Ingredient",
+        "price": 1500,
+        "quantity": 10,
+        "size": null
+      }
+    ],
+    "hasDeal": false,
+    "isActive": true,
+    "createdAt": "2026-12-07T15:58:21.976Z",
+    "updatedAt": "2026-12-07T15:58:21.976Z"
+  }
+]
